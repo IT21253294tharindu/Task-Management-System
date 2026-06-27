@@ -38,7 +38,7 @@ const Register = () => {
     username: "",
     email: "",
     password: "",
-    role: "User",
+    role: "user",
   };
 
   const validationSchema = Yup.object({
@@ -55,7 +55,7 @@ const Register = () => {
       .required("Password is required"),
 
     role: Yup.string()
-      .oneOf(["User", "Admin"], "Invalid role")
+      .oneOf(["user", "admin"], "Invalid role")
       .required("Role is required"),
   });
 
