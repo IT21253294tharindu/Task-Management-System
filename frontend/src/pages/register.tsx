@@ -55,7 +55,7 @@ const Register = () => {
       .required("Password is required"),
 
     role: Yup.string()
-      .oneOf(["user", "admin"], "Invalid role")
+      .oneOf(["User", "Admin"], "Invalid role")
       .required("Role is required"),
   });
 
@@ -171,8 +171,8 @@ const Register = () => {
                         <SelectValue placeholder="Select role" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="User">User</SelectItem>
-                        <SelectItem value="Admin">Admin</SelectItem>
+                        <SelectItem value="user">User</SelectItem>
+                        <SelectItem value="admin">Admin</SelectItem>
                       </SelectContent>
                     </Select>
                     <ErrorMessage
