@@ -11,4 +11,4 @@ router.put('/:id', usercontroller.updateUser);
 router.delete('/:id', usercontroller.deleteUser);
 
 
-module.exports = router;
+export default router;

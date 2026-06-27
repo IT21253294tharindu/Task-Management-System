@@ -34,6 +34,6 @@ const TaskSchema = new Schema({
   }, { timestamps: true });
 
 const Task = mongoose.model('Task', TaskSchema);
-module.exports = Task;
+export default Task;
 
 
