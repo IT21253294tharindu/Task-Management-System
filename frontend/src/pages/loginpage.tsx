@@ -37,9 +37,9 @@ const Login = () => {
       .email("Enter a valid email")
       .required("Email is required"),
 
-    /* password: Yup.string()
+    password: Yup.string()
       .min(6, "Password must be at least 6 characters")
-      .required("Password is required"), */
+      .required("Password is required"),
   });
 
   const getErrorMessage = (error: unknown) => {
