@@ -4,7 +4,7 @@ import jwt from "jsonwebtoken";
 
 // User registration
 export const register = async (req, res) => {
-  const { name, username, password, email, role } = req.body;
+  const {username, password, email, role } = req.body;
 
   try {
     // Check if user already exists
@@ -20,7 +20,6 @@ export const register = async (req, res) => {
 
     // Create a new user
     const newUser = new user({
-      name,
       username,
       password: hashedPassword,
       email,
