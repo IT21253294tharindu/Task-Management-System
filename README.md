@@ -21,6 +21,25 @@ Backend Live URL: https://task-management-system-vi3t.onrender.com/
 
 GitHub Repository: https://github.com/IT21253294tharindu/Task-Management-System.git
 
+## Sample Demo Accounts
+
+
+### Admin
+
+```txt
+Email: tharindunavi1@gmail.com
+Password: 123456
+Role: admin
+```
+
+### User
+
+```txt
+Email: sahannimantha@gmail.com
+Password: 123456
+Role: user
+```
+
 
 ## Features
 
@@ -598,24 +617,7 @@ http://localhost:5173
 
 
 
-## Sample Demo Accounts
 
-
-### Admin
-
-```txt
-Email: tharindunavi1@gmail.com
-Password: 123456
-Role: admin
-```
-
-### User
-
-```txt
-Email: sahannimantha@gmail.com
-Password: 123456
-Role: user
-```
 
 
 ## Future Improvements
